@@ -12,7 +12,6 @@
 
 ## 自动发布需要填入以下参数
 
-
     ALI_TOKEN: 阿里Token  
     GH_PAT: Github Token 
     GT_TOKEN:Gitee Token  
