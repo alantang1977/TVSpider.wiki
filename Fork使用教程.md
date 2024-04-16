@@ -2,8 +2,7 @@
 
 ![image](https://github.com/alantang1977/TVSpider/assets/107459091/712de575-6652-4bb8-8ed8-165790353895)
 
-### 如果不需要自动发布的，可以去除仅fork Main仓库，将所有分支都fork到自己的Github仓库和Gitee仓库中。
-
+### `如果不需要自动发布的，可以去除仅fork Main仓库，将所有分支都fork到自己的Github仓库和Gitee仓库中`
 ## Actions
 
 ![image](https://github.com/alantang1977/TVSpider/assets/107459091/94761ef4-be7e-4237-bac4-0a809ddb378b)
