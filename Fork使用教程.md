@@ -13,7 +13,8 @@ Welcome to the TVSpider wiki!
 
 ## 自动发布需要填入以下参数
 
-ALI_TOKEN: 阿里Token  
+
+     ALI_TOKEN: 阿里Token  
 GH_PAT: Github Token 
 GT_TOKEN:Gitee Token  
 GITHUBPATH: Github仓库日志如 jadehh/TVSpider这样的格式 
