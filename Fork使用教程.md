@@ -13,7 +13,7 @@ Welcome to the TVSpider wiki!
 
 ## 自动发布需要填入以下参数
 
-— ALI_TOKEN: 阿里Token 
+> ALI_TOKEN: 阿里Token 
  
 GH_PAT: Github Token 
 
@@ -23,4 +23,4 @@ GITHUBPATH: Github仓库日志如 jadehh/TVSpider这样的格式
 
 GITEEPATH: Gitee 仓库地址
 
-这样就可以自动将配置文件写入对应的Git仓库中 > 
+这样就可以自动将配置文件写入对应的Git仓库中> 
