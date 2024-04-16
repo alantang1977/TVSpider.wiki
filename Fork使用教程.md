@@ -1,4 +1,3 @@
-# Welcome to the TVSpider wiki!
 ## Fork
 
 ![image](https://github.com/alantang1977/TVSpider/assets/107459091/712de575-6652-4bb8-8ed8-165790353895)
